@@ -1,6 +1,8 @@
 const form = document.getElementById("formTareas");
 const input = document.getElementById("tareaInput");
 const lista = document.getElementById("listaTareas");
+tareas = cargarTareas();
+
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -10,6 +12,9 @@ form.addEventListener("submit", (event) => {
     }
     
     agregarTareas(inputUser);
+    guardarTareas();
+    console.log(localStorage.getItem("tareas"));
+    
 
     const nuevaTarea = document.createElement("li");
     const botonElim = document.createElement("button");
@@ -19,13 +24,12 @@ form.addEventListener("submit", (event) => {
     botonElim.addEventListener("click", () =>{
         nuevaTarea.remove();
         eliminarTareas(inputUser);
-        console.log(tareas);
-        
-    });
+        guardarTareas();
+    })
     
     lista.appendChild(nuevaTarea);
     nuevaTarea.appendChild(botonElim);
 
     input.value = "";
 
-});
+})
