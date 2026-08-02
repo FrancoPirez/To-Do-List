@@ -59,8 +59,39 @@ button:hover{
     background-color: #0056b3;
 }
 
-.completada {
+
+#listaTareas{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+#listaTareas li{
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+
+#listaTareas li button{
+    padding: 7px 12px;
+    font-size: 14px;
+    background-color: #dc3545;
+}
+
+#listaTareas li button:hover{
+    background-color: #b02a37;
+}
+
+
+.completada{
     text-decoration: line-through;
     opacity: 0.6;
-    cursor: pointer;
 }
