@@ -58,3 +58,9 @@ button{
 button:hover{
     background-color: #0056b3;
 }
+
+.completada {
+    text-decoration: line-through;
+    opacity: 0.6;
+    cursor: pointer;
+}
